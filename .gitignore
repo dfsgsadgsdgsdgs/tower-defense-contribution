@@ -1,0 +1,5 @@
+# Documentation-only allowlist; do not accidentally stage Unreal or personal files.
+/*
+!/.gitignore
+!/README.md
+!/CONTRIBUTION.md
